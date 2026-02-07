@@ -1,3 +1,4 @@
+<<<<<<< HEAD
  # Avatar NFT Smart Contract
 
  ## Table of Contents
@@ -50,4 +51,7 @@
 
    ##Contract Deployment Details:
    CDL4C56QIH76AZDZN5YIK2Q6Q5KQREYX4HIZSTNSSCFQS3WTW7PHFLW3
-   <img width="1919" height="838" alt="image" src="https://github.com/user-attachments/assets/bf8d49c3-027f-4dc4-a584-20b89c433ae1" />
+  <img width="1919" height="838" alt="image" src="https://github.com/user-attachments/assets/bf8d49c3-027f-4dc4-a584-20b89c433ae1" />
+
+Smartcontract deployed address: CBHLCEAS7RULUOMVBH2C7C5PMXMBWJSNYBE3S5W2U5GWIGXICJ4RMVHG
+Smartcontract deployed address explorer link:  https://lab.stellar.org/r/testnet/contract/CBHLCEAS7RULUOMVBH2C7C5PMXMBWJSNYBE3S5W2U5GWIGXICJ4RMVHG
