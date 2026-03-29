@@ -1,9 +1,9 @@
-import logo from './logo.svg';
 import './App.css';
 import Header from './components/Header';
 import { useState, createContext } from 'react';
 import {SendFeedback} from './components/SendFeedback';
 import {FetchFeedback} from './components/FetchFeedback';
+import AvatarGallery from './components/AvatarGallery';
 
 const pubKeyData = createContext();
 
@@ -18,6 +18,7 @@ function App() {
         <div>
           <SendFeedback />
           <FetchFeedback />
+          <AvatarGallery />
         </div>
       </pubKeyData.Provider>
     </div>

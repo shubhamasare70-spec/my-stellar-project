@@ -56,8 +56,8 @@ This contract is designed to serve as a launchpad — whether for a gaming studi
 
 - **Anonymous Feedback dApp (included in repo)**: This repository also contains an "Anonymous Feedback" Soroban smart contract and frontend integration.
 
-   - Deployed anonymous-feedback contract: `CBHLCEAS7RULUOMVBH2C7C5PMXMBWJSNYBE3S5W2U5GWIGXICJ4RMVHG`
-   - Explorer: https://lab.stellar.org/r/testnet/contract/CBHLCEAS7RULUOMVBH2C7C5PMXMBWJSNYBE3S5W2U5GWIGXICJ4RMVHG
+  - Deployed anonymous-feedback contract: `CBHLCEAS7RULUOMVBH2C7C5PMXMBWJSNYBE3S5W2U5GWIGXICJ4RMVHG`
+  - Explorer: https://lab.stellar.org/r/testnet/contract/CBHLCEAS7RULUOMVBH2C7C5PMXMBWJSNYBE3S5W2U5GWIGXICJ4RMVHG
 
 ### Anonymous Feedback dApp summary
 
@@ -80,4 +80,3 @@ Install Node and dependencies, then run the React development server:
 npm install
 npm start
 ```
-

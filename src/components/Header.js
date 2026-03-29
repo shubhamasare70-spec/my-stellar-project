@@ -30,7 +30,7 @@ const Header = ({ pubKey, setPubKey }) => {
 
   return (
     <div className="bg-gray-300 h-20 flex justify-between items-center px-10">
-      <div className="text-3xl font-bold">Stellar dApp</div>
+      <div className="text-3xl font-bold">Avatar NFTs</div>
 
       <div className="flex items-center gap-4">
         {pubKey && (
